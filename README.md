@@ -30,7 +30,12 @@ Hoje quase toda a energia vai pra **[SANCTUM](https://github.com/Main2PacketORG/
 ### [SANCTUM](https://github.com/Main2PacketORG/SANCTUM) — Backrooms co-op horror
 
 <div align="center">
-  <img src="assets/sanctum_screenshot.png" alt="SANCTUM — gerador no Galpão Oeste iluminado pela lanterna" width="100%" />
+  <img src="assets/sanctum_menu.png" alt="SANCTUM — menu principal" width="100%" />
+</div>
+
+<div align="center">
+  <img src="assets/sanctum_screenshot.png" alt="SANCTUM — gerador no Galpão Oeste iluminado pela lanterna" width="49%" />
+  <img src="assets/sanctum_corredor.png" alt="SANCTUM — corredor leste" width="49%" />
 </div>
 
 > Um jogo de terror em primeira pessoa ambientado no Nível 0 das Backrooms. Você acorda no corredor leste com uma lanterna na mão e uma única missão: **restaurar a energia, abrir o portão e sair do Nível 0** — antes que o que anda pelos corredores encontre você.
